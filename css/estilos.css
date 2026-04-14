@@ -1,0 +1,190 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #dcdcdc;
+}
+
+.contenedor {
+  max-width: 420px;
+  margin: 0;
+  padding-left: 60px;
+  padding-right: 20px;
+}
+header {
+  text-align: left;
+  padding: 0;
+}
+
+/* TEXTOS DEL HEADER */
+.linea1 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.linea2 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.linea3 {
+  font-size: 20px;
+  margin: 0;
+}
+
+/* LOGO */
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 5px 0 0 0;
+}
+
+/* TITULOS GENERALES */
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  font-size: 22px;
+}
+
+/* SECCIÓN */
+.titulo-seccion {
+  font-weight: bold;
+  font-size: 22px;
+  margin: 20px 0 10px 0;
+}
+
+
+
+
+/* VISOR */
+.visor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.visor button {
+  background: none;
+  border: none;
+  font-size: 14px;
+}
+
+.visor-contenido {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+border: 1px solid #000;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.visor img {
+  width: 100%;
+  max-width: 500px;
+transition: opacity 0.3s ease;
+}
+
+
+#descripcion {
+  font-size: 16px;
+  margin-top: 10px;
+  line-height: 1.4;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+#descripcion.activo {
+  opacity: 1;
+}
+
+.controles {
+ display: flex;
+  width: 100%;
+  margin-bottom: 10px;
+  border: 1px solid #000;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.btn-nav {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 6px 0;      /* 👈 menos alto */
+  font-size: 10px;     /* 👈 más chico */
+  text-transform: none;
+  letter-spacing: 0.2px;
+  font-weight: 400;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.btn-nav:not(:last-child) {
+  border-right: 1px solid #000;
+}
+
+.btn-nav:hover {
+  background: #d6d6d6;
+  color: #111;
+}
+
+/* CUADROS */
+.cuadros {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.cuadro {
+  height: 60px;
+  background: #ddd;
+  transition: 0.3s;
+}
+
+.cuadro:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+#textoActivo {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+/* POPUP */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-box {
+  background: turquoise;
+  padding: 25px;
+  max-width: 300px;
+  position: relative;
+}
+
+#cerrarPopup {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  cursor: pointer;
+}
+
+/* ICONOS */
+.iconos img {
+  width: 30px;
+  margin: 5px;
+}
